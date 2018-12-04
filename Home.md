@@ -30,6 +30,21 @@ Aturan membuat file layout baru :
 4. ...
 5. ...
 
+File Penting : 
+
+1. AndroidManifest.xml
+Tambahkan activity yang sudah dibuat pada file ini
+2. colors.xml
+Untuk sample warna tidak perlu menambahkan key baru, didalam color.xml seudah disediakan berbagai pilihan warna yang bisa digunakan
+3. dimens.xml
+Untuk memudahkan mengatur spasi untuk ukuran padding dan margin kita buatkan pengaturan string yang bisa dipakai
+4. strings-data.xml
+Digunakan untuk menyimpan data dummy, memudahkan untuk generate data jika dibutuhkan
+5. strings.xml
+Digunakan untuk menyimpan file string untuk translasi bahasa
+
+#######################################################################################################
+
 Setting your email address for a single repository
 
 Setting your email address for a single repository
@@ -47,16 +62,3 @@ Confirm that you have set the email address correctly in Git:
 git config user.email
 email@example.com
 Add the email address to your GitHub account by setting your commit email address on GitHub, so that your commits are attributed to you and appear in your contributions graph.
-
-File Penting : 
-
-1. AndroidManifest.xml
-Tambahkan activity yang sudah dibuat pada file ini
-2. colors.xml
-Untuk sample warna tidak perlu menambahkan key baru, didalam color.xml seudah disediakan berbagai pilihan warna yang bisa digunakan
-3. dimens.xml
-Untuk memudahkan mengatur spasi untuk ukuran padding dan margin kita buatkan pengaturan string yang bisa dipakai
-4. strings-data.xml
-Digunakan untuk menyimpan data dummy, memudahkan untuk generate data jika dibutuhkan
-5. strings.xml
-Digunakan untuk menyimpan file string untuk translasi bahasa
