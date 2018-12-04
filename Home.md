@@ -43,7 +43,13 @@ Digunakan untuk menyimpan data dummy, memudahkan untuk generate data jika dibutu
 5. strings.xml
 Digunakan untuk menyimpan file string untuk translasi bahasa
 
-#######################################################################################################
+###########################################################################
+
+VCS --> Git --> Branches
+
+then select origin/master --> Rebase
+
+###########################################################################
 
 Setting your email address for a single repository
 
