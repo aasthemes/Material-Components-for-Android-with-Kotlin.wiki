@@ -45,9 +45,12 @@ Digunakan untuk menyimpan file string untuk translasi bahasa
 
 ###########################################################################
 
+Rebase
 VCS --> Git --> Branches
-
 then select origin/master --> Rebase
+
+Check Remote Branch
+git branch -vv   # doubly verbose!
 
 ###########################################################################
 
